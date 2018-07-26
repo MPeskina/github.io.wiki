@@ -8,3 +8,12 @@
 
 Материалы для изучения: **синтаксис и функционал таких языков программирования, как JavaScript, Vuejs, языков разметки Html и Xml и т.д. Программная составляющая существующей системы управления индивидуальными планами магистрантов.**
 
+***
+# Дневник
+* [25.06.2018](https://github.com/MPeskina/github.io/wiki/25.06.2018)
+* [26.06.2018](https://github.com/MPeskina/github.io/wiki/26.06.2018)
+* [27.06.2018](https://github.com/MPeskina/github.io/wiki/27.06.2018)
+* [28.06.2018](https://github.com/MPeskina/github.io/wiki/28.06.2018)
+* [29.06.2018](https://github.com/MPeskina/github.io/wiki/28.06.2018)
+* [очень важное замечание](https://pp.userapi.com/c840429/v840429769/60a7c/_UxkWEia01A.jpg)
+
