@@ -17,3 +17,16 @@
 * [28.06.2018](https://github.com/MPeskina/github.io/wiki/28.06.2018)
 * [29.06.2018](https://github.com/MPeskina/github.io/wiki/28.06.2018)
 
+## Неделя 2
+* [02.07.2018](https://github.com/MPeskina/github.io/wiki/02.07.2018)
+* [03.07.2018](https://github.com/MPeskina/github.io/wiki/03.07.2018)
+* [04.07.2018](https://github.com/MPeskina/github.io/wiki/04.07.2018)
+* [05.07.2018](https://github.com/MPeskina/github.io/wiki/05.07.2018)
+* [06.07.2018](https://github.com/MPeskina/github.io/wiki/06.07.2018)
+
+## Неделя 3
+* [09.07.2018](https://github.com/MPeskina/github.io/wiki/09.07.2018)
+* [10.07.2018](https://github.com/MPeskina/github.io/wiki/10.07.2018)
+* [11.07.2018](https://github.com/MPeskina/github.io/wiki/11.07.2018)
+* [12.07.2018](https://github.com/MPeskina/github.io/wiki/12.07.2018)
+* [13.07.2018](https://github.com/MPeskina/github.io/wiki/13.07.2018)
